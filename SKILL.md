@@ -7,6 +7,12 @@ description: Use when reviewing a behavioral design for completeness. Examine ho
 
 When a behavior spans decisions, automatic processing, or state transitions, trace the connected path before declaring that behavior fully designed.
 
+## 呼び出し経路
+
+| 大分類 | 詳細分類 |
+| --- | --- |
+| レビュー | 振る舞いの実行経路を設計監査する |
+
 ## Core rule
 
 Judge design completion by tracing the actual execution path, not by checking only that the required capabilities are described individually.
